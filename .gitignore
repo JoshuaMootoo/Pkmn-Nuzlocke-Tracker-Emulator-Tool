@@ -1,0 +1,33 @@
+# .NET build artefacts
+bin/
+obj/
+*.user
+
+# SQLite database (runtime data — do not commit)
+*.db
+*.db-shm
+*.db-wal
+
+# Service account key — NEVER commit credentials
+NuzlockeTracker.Api/secrets/service-account.json
+
+# ASP.NET Core user secrets
+appsettings.*.json
+!appsettings.Development.json
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+.idea/
+
+# macOS
+.DS_Store
+
+# Rider / Resharper
+_ReSharper*/
+*.ReSharper
+*.DotSettings.user
